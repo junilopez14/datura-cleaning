@@ -4,7 +4,7 @@ Landing page estática en HTML5, CSS3 y JavaScript vanilla, preparada para publi
 
 ## Editar el contenido
 
-1. **Sustituir imágenes provisionales:** cambia los archivos de `assets/images/` manteniendo los nombres actuales, o actualiza sus rutas en `index.html`. Exporta fotografías optimizadas en WebP o AVIF cuando sea posible y conserva una proporción parecida. La imagen hero debe tener al menos 900 × 1080 px; las de galería, unas 840 × 620 px; y la imagen social `og-image.jpg`, 1200 × 630 px.
+1. **Sustituir fotografías:** cambia los archivos de `assets/images/` manteniendo los nombres actuales, o actualiza sus rutas en `index.html`. Exporta fotografías optimizadas en WebP o AVIF cuando sea posible y conserva la proporción de cada hueco: `hero.jpg` en vertical 5:6, `about.jpg` en vertical 4:5, las de galería (`gallery-01.jpg` … `gallery-07.jpg`) en horizontal 4:3 a unos 840 × 630 px, y la imagen social `og-image.jpg` a 1200 × 630 px. Si cambias el número de fotos de la galería, actualiza también los `aria-label` de cada diapositiva y el texto inicial de `data-carousel-status` en `index.html`.
 2. **No romper el carrusel:** conserva cada elemento `.carousel-slide`, sus atributos accesibles, el pie de foto y las dimensiones `width`/`height`. Se pueden añadir o quitar diapositivas; los indicadores se regeneran mediante JavaScript.
 3. **Modificar servicios y textos:** edita las secciones correspondientes en `index.html`. Cada servicio es un `<article class="service-card">` y puede duplicarse o retirarse sin cambiar JavaScript.
 4. **Actualizar WhatsApp:** busca `34622443469` en `index.html` y `404.html`. Cambia tanto el número de la URL `wa.me` como, si procede, el mensaje codificado. No añadas `+`, espacios ni guiones al número dentro de `wa.me`.
